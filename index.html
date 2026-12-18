@@ -1,0 +1,1788 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <title>為什麼台灣選舉總像亡國之戰？｜EP607 圖文合輯</title>
+  <meta name="description" content="整合 EP607 葉耀元訪談紀要與 12 頁漫畫，支援手機翻頁、漫畫放大與互動比較。">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --border-secondary: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --secondary-tint: #eaf1f3;
+      --tertiary: #785008;
+      --tag-bg: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Semantic */
+      --positive: #2b6e52;
+      --positive-tint: #eaf3ee;
+      --warning: #785008;
+      --focus: #1f4e5f;
+
+      /* Fonts */
+      --font-headline: 'Noto Serif TC', 'Source Serif 4', serif;
+      --font-body: 'Noto Sans TC', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Noto Sans TC', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+      --badge-radius: 2px;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --row-border: 1px solid var(--outline-variant);
+      --btn-secondary-border: 1px solid var(--border-secondary);
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.125rem, 1.35rem + 2.8vw, 3.375rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem);
+      --subhead-size: clamp(1.125rem, 1.02rem + 0.45vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+      --pill-size: 0.6875rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Briefing Defining Treatments */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: var(--pill-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      line-height: 1.2;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      letter-spacing: 0;
+    }
+    .dossier-meta .latin-upper {
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .hero-header {
+      padding-top: var(--space-sm);
+    }
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-md);
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.5;
+      color: var(--secondary);
+      margin: 0 0 var(--space-lg);
+      max-width: 62ch;
+    }
+
+    /* Section Headings */
+    .narrative-section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      padding-top: var(--space-md);
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--headline-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.22;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .section-deck {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: 0;
+      max-width: 65ch;
+      line-height: 1.5;
+    }
+    .prose {
+      max-width: 65ch;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .prose + .prose {
+      margin-top: var(--space-sm);
+    }
+    .prose-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      max-width: 65ch;
+    }
+
+    /* Figure cards */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .figure-card .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem);
+      line-height: 1.15;
+      color: var(--on-surface);
+      font-variant-numeric: lining-nums tabular-nums;
+      margin-top: var(--space-xs);
+    }
+    .figure-card .fig-label {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+    }
+    .figure-card .fig-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+      margin-top: var(--space-xs);
+    }
+
+    /* Aside / Callout band */
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .aside-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .aside-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.1875rem;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .tag-chip {
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Collapsible details */
+    .inline-details {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+    .inline-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--secondary);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      min-height: 44px;
+    }
+    .inline-details summary::-webkit-details-marker { display: none; }
+    .inline-details[open] summary {
+      margin-bottom: var(--space-md);
+      border-bottom: var(--card-border);
+      padding-bottom: var(--space-sm);
+    }
+    .details-body {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+    .mini-stat {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+    .mini-stat strong {
+      display: block;
+      font-family: var(--font-headline);
+      font-size: 1.25rem;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Interactive Workspace Panels */
+    .interactive-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      container-type: inline-size;
+    }
+    .panel-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-md);
+      border-bottom: var(--card-border);
+      padding-bottom: var(--space-md);
+    }
+    .panel-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      font-weight: 600;
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+    .panel-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.3125rem;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    /* Buttons */
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .tab-btn {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--btn-secondary-border);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .tab-btn:hover {
+      background: var(--surface-container);
+    }
+    .tab-btn:active {
+      transform: translateY(1px);
+    }
+    .tab-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .tab-btn[disabled] {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Split layout inside interactive panels */
+    .split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+    }
+    @container (max-width: 620px) {
+      .split-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .compare-box {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .compare-box.is-focal {
+      border-top: 3px solid var(--secondary);
+    }
+    .compare-box.is-gold {
+      border-top: 3px solid var(--data-2);
+    }
+    .compare-country {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .compare-box.is-gold .compare-country {
+      color: var(--tertiary);
+    }
+    .compare-headline {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.1875rem;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .compare-text {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+      line-height: 1.6;
+    }
+    .compare-list {
+      margin: var(--space-xs) 0 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Spectrum Bars */
+    .spectrum-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      padding-top: var(--space-sm);
+    }
+    .spectrum-row {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .spectrum-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    .spectrum-bar {
+      display: flex;
+      width: 100%;
+      height: 32px;
+      border-radius: var(--rounded);
+      overflow: hidden;
+      border: var(--card-border);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .seg-red {
+      background: var(--data-4);
+      color: var(--on-error);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .seg-blue {
+      background: var(--data-1);
+      color: var(--on-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .seg-green {
+      background: var(--data-3);
+      color: var(--on-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .seg-mid {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Data Table */
+    .briefing-table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+    .briefing-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9375rem;
+    }
+    .briefing-table thead th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      background: var(--surface-container);
+      border-bottom: var(--section-rule);
+      padding: var(--space-sm) var(--space-md);
+      font-weight: 600;
+    }
+    .briefing-table tbody td {
+      padding: var(--space-md);
+      border-bottom: var(--row-border);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .briefing-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .briefing-table tbody td:first-child {
+      font-weight: 600;
+      color: var(--secondary);
+      white-space: nowrap;
+    }
+
+    /* Era Stepper */
+    .era-track {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    @container (max-width: 620px) {
+      .era-track {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .era-btn {
+      min-height: 56px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--btn-secondary-border);
+      background: var(--background);
+      color: var(--on-surface);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .era-btn:hover {
+      background: var(--surface-container);
+    }
+    .era-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .era-btn .era-year {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      opacity: 0.8;
+    }
+    .era-btn .era-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* Supply chain simulator */
+    .sim-strip {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    /* Myth Buster Cards */
+    .myth-selector {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    @container (max-width: 620px) {
+      .myth-selector {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+    .myth-btn {
+      min-height: 56px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--btn-secondary-border);
+      background: var(--background);
+      color: var(--on-surface);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .myth-btn:hover {
+      background: var(--surface-container);
+    }
+    .myth-btn.is-active {
+      background: var(--secondary);
+      color: var(--on-primary);
+      border-color: var(--secondary);
+    }
+    .myth-idx {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      padding-top: var(--space-xs);
+      opacity: 0.85;
+    }
+    .myth-label {
+      font-weight: 600;
+      font-size: 0.9375rem;
+      line-height: 1.4;
+    }
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+      gap: var(--space-md);
+    }
+    @container (max-width: 620px) {
+      .evidence-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+    .claim-card {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border-left: 4px solid var(--data-4);
+    }
+    .reality-card {
+      background: var(--positive-tint);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border-left: 4px solid var(--data-3);
+    }
+    .card-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+    .claim-card .card-tag { color: var(--error); }
+    .reality-card .card-tag { color: var(--positive); }
+
+    /* Discourse Decoder */
+    .decoder-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .decoder-result {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+    }
+    @media (max-width: 640px) {
+      .decoder-result {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    /* Pull Quote */
+    .pull-quote {
+      border-left: 4px solid var(--primary-container);
+      padding: var(--space-sm) var(--space-lg);
+      margin: var(--space-sm) 0;
+      background: var(--surface-container-low);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+    }
+    .pull-quote p {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      line-height: 1.5;
+      margin: 0 0 var(--space-xs);
+      color: var(--on-surface);
+    }
+    .pull-quote cite {
+      font-style: normal;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* SVG Schematic Container */
+    .schematic-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .schematic-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Footer */
+    .source-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-lg);
+      margin-top: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+    .source-footer strong {
+      color: var(--on-surface);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .interactive-panel {
+        padding: var(--space-md);
+      }
+      .figure-card {
+        padding: var(--space-md);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  
+    /* Combined mobile reading edition. */
+    :root { --label-size: 0.875rem; --pill-size: 0.8125rem; }
+    html { font-size: 100%; overflow-x: visible; -webkit-text-size-adjust: 100%; }
+    body { font-size: var(--body-size); overflow-x: visible; }
+    body, p, h1, h2, h3, h4, a, button, span { overflow-wrap: anywhere; }
+    button, input, select { touch-action: manipulation; }
+    button, select { min-width: 44px; line-height: 1.5; }
+    button { white-space: normal; }
+    img { max-width: 100%; }
+    section[id] { scroll-margin-top: 1rem; }
+    .page-grid { width: 100%; }
+    .skip-link { position: absolute; top: -10rem; left: 1rem; z-index: 100; background: var(--primary); color: var(--on-primary); padding: 0.75rem 1rem; }
+    .skip-link:focus { top: 1rem; }
+    .merge-intro { font-size: 1.0625rem; line-height: 1.75; max-width: 60ch; margin: 0 0 1.5rem; color: var(--on-surface-variant); }
+    .merge-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .merge-nav a, .reader-link { min-height: 44px; padding: 0.625rem 0.875rem; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-secondary); border-radius: var(--rounded); text-decoration: none; color: var(--secondary); font-size: 0.9375rem; font-weight: 600; line-height: 1.5; }
+    .merge-nav a:first-child { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+    .merge-nav a:hover, .reader-link:hover { background: var(--surface-container); color: var(--on-surface); }
+    .source-note { font-size: 0.875rem; line-height: 1.7; color: var(--on-surface-variant); margin: 1rem 0 0; }
+    .original-heading { font-size: var(--headline-size); line-height: 1.4; }
+    .original-overview { border-top: var(--section-rule); padding-top: 1.5rem; }
+    .original-overview .standfirst { font-size: 1.0625rem; font-weight: 400; color: var(--on-surface-variant); }
+    .reveal { opacity: 1; transform: none; }
+    .compare-text, .compare-list, .myth-label, .era-btn .era-name, .details-body { font-size: 1rem; }
+    .compare-country { flex-wrap: wrap; align-items: start; gap: 0.375rem 1rem; }
+    .spectrum-label-row { flex-wrap: wrap; }
+    .spectrum-bar { height: auto; min-height: 44px; overflow: visible; font-size: 0.875rem; }
+    .spectrum-bar > div { padding: 0.5rem 0.25rem; text-align: center; overflow-wrap: anywhere; }
+    .briefing-table-wrap, .schematic-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+    .briefing-table { min-width: 42rem; font-size: 1rem; }
+    .briefing-table th, .briefing-table td { overflow-wrap: normal; }
+    .schematic-svg { min-width: 62rem; }
+    .scroll-hint { font-size: 0.875rem; color: var(--on-surface-variant); margin: 0; }
+    .comic-reader { border-top: var(--section-rule); padding-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+    .comic-reader h2 { margin: 0; font-size: var(--headline-size); font-family: var(--font-headline); line-height: 1.4; }
+    .comic-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    .comic-controls button, .comic-zoom-btn, .zoom-toolbar button, .zoom-toolbar select { font: inherit; min-height: 44px; padding: 0.625rem 0.875rem; border: 1px solid var(--border-secondary); border-radius: var(--rounded); background: var(--surface-container-low); color: var(--on-surface); cursor: pointer; }
+    .comic-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
+    .comic-controls label { font-size: 0.875rem; color: var(--on-surface-variant); }
+    .comic-controls select { font: inherit; font-size: 1rem; min-height: 44px; flex: 1; min-width: 0; max-width: 100%; border: 1px solid var(--border-secondary); background: var(--surface-container-low); color: var(--on-surface); padding: 0.625rem 2rem 0.625rem 0.75rem; border-radius: var(--rounded); }
+    .comic-reader-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); grid-template-areas: 'art caption'; gap: 1.5rem; align-items: start; }
+    .comic-art { grid-area: art; margin: 0; }
+    .comic-image-button { display: block; width: 100%; border: 1px solid var(--outline-variant); padding: 0; background: transparent; border-radius: var(--rounded-lg); cursor: zoom-in; }
+    .comic-image-button img { display: block; width: 100%; height: auto; border-radius: inherit; }
+    .comic-art figcaption { font-size: 0.875rem; color: var(--on-surface-variant); margin-top: 0.5rem; }
+    .comic-caption { grid-area: caption; padding: 1.25rem; border-top: 3px solid var(--primary-container); background: var(--surface-container-low); border-radius: var(--rounded-lg); }
+    .comic-caption .page-label { margin: 0 0 0.5rem; color: var(--tertiary); font-size: 0.875rem; font-weight: 600; }
+    .comic-caption h3 { font: 700 1.375rem/1.5 var(--font-headline); margin: 0 0 1rem; }
+    .comic-caption p { margin: 0 0 1rem; font-size: 1rem; line-height: 1.8; }
+    .comic-caption .comic-zoom-btn { width: 100%; background: var(--primary); color: var(--on-primary); border-color: var(--primary); margin-bottom: 0.75rem; }
+    .comic-caption .reader-link { width: 100%; }
+    .comic-bottom { justify-content: space-between; border-top: 1px solid var(--outline-variant); padding-top: 1rem; }
+    .comic-page-status { font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+    .comic-related { padding: 0.875rem 1rem; background: var(--secondary-tint); border-left: 3px solid var(--secondary); font-size: 1rem; margin: 0; }
+    .comic-related a { color: var(--secondary); text-underline-offset: 0.2em; display: inline-block; padding-block: 0.5rem; min-height: 44px; }
+    dialog#comic-dialog { width: min(70rem, calc(100% - 1rem)); height: min(95dvh, 70rem); max-height: calc(100dvh - 1rem); max-width: calc(100% - 1rem); padding: 0; border: 1px solid var(--outline); border-radius: var(--rounded-lg); background: var(--background); color: var(--on-surface); overflow: hidden; }
+    dialog#comic-dialog[open] { display: flex; flex-direction: column; }
+    #comic-dialog::backdrop { background: rgb(0 0 0 / 70%); }
+    .zoom-toolbar { flex: 0 0 auto; padding: 0.75rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; border-bottom: 1px solid var(--outline-variant); }
+    .zoom-toolbar h2 { margin: 0; font-size: 1rem; font-family: var(--font-body); flex: 1 1 13rem; }
+    .zoom-toolbar select { width: auto; font-size: 1rem; }
+    .zoom-stage { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: var(--surface-container); }
+    .zoom-stage img { display: block; width: 200%; max-width: none; height: auto; }
+    .zoom-help { margin: 0; padding: 0.5rem 0.75rem; flex: 0 0 auto; font-size: 0.875rem; border-top: 1px solid var(--outline-variant); }
+    @media (max-width: 760px) {
+      .comic-reader-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'caption' 'art'; gap: 1rem; }
+      .comic-caption { padding: 1rem; }
+      .comic-caption h3 { margin-bottom: 0.5rem; font-size: 1.25rem; }
+      .comic-caption .comic-zoom-btn, .comic-caption .reader-link { width: auto; margin-bottom: 0; }
+      .comic-controls select { flex-basis: 100%; order: 2; }
+      .comic-controls label { flex: 1; order: 1; }
+      .comic-controls [data-comic-prev] { order: 0; }
+      .comic-controls [data-comic-next] { order: 3; }
+      .comic-controls:not(.comic-bottom) [data-comic-next] { order: 0; }
+      .split-grid, .evidence-grid { grid-template-columns: minmax(0, 1fr); }
+      .era-track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .myth-selector { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: 1rem max(1rem, env(safe-area-inset-right)) 2.5rem max(1rem, env(safe-area-inset-left)); }
+      .title { font-size: clamp(1.875rem, 7vw, 2.5rem); line-height: 1.35; }
+      .section-title { line-height: 1.4; }
+      .merge-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .merge-nav a { font-size: 0.875rem; }
+      .merge-nav a:first-child { grid-column: 1 / -1; }
+      .btn-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tab-btn { justify-content: center; padding: 0.625rem 0.75rem; }
+      .decoder-box .tab-btn:last-child { grid-column: 1 / -1; }
+      .compare-country > span { flex-basis: 100%; }
+      .compare-box, .aside-box, .decoder-box, .decoder-result, .schematic-card, .inline-details { padding: 1rem; }
+      .inline-details summary { flex-wrap: wrap; gap: 0.5rem; }
+      .figure-card .value { font-size: 1.75rem; line-height: 1.35; }
+      .dossier-meta { line-height: 1.7; }
+      .zoom-toolbar h2 { flex-basis: 100%; }
+      .zoom-toolbar select { flex: 1; min-width: 0; }
+      .zoom-toolbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 55%; overflow-y: auto; }
+      .zoom-toolbar h2 { grid-column: 1 / -1; }
+      .zoom-toolbar #comic-dialog-close { grid-column: 2; grid-row: 2; }
+      .zoom-toolbar label[for="comic-zoom-select"] { grid-column: 1; grid-row: 2; }
+      .zoom-toolbar select { grid-column: 1 / -1; grid-row: 3; width: 100%; }
+      .comic-bottom button { flex: 1; }
+      .comic-page-status { order: -1; flex-basis: 100%; text-align: center; }
+    }
+    @media print {
+      .merge-nav, .comic-controls, .comic-zoom-btn, .skip-link, .scroll-hint, #comic-dialog { display: none; }
+      .reveal { opacity: 1; transform: none; }
+      .briefing-table, .schematic-svg { min-width: 0; }
+      .briefing-table-wrap, .schematic-scroll { overflow: visible; }
+    }
+
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#sec-comic">跳至漫畫與正文</a>
+  <main class="page-grid">
+    <!-- MASTHEAD & HERO -->
+    <header class="hero-header">
+      <div class="dossier-bar">
+        <span class="dossier-pill">BRIEFING</span>
+        <span class="dossier-meta">
+          台通 <span class="latin-upper">EP607</span> 不政歸研究室 ｜ 政治學與地緣戰略紀要 ｜ 2026 年 12 月整理
+        </span>
+      </div>
+      <h1 class="title">為什麼台灣選舉總像亡國之戰？</h1>
+      <p class="merge-intro">從餐桌上的選舉爭論，到國家定位與公民參與。先讀 12 頁漫畫，再對照 EP607 葉耀元訪談的文字紀要與互動解說。</p>
+      <nav class="merge-nav" aria-label="閱讀導覽">
+        <a href="#sec-comic">漫畫閱讀</a><a href="#sec-democracy">台美民主比較</a><a href="#sec-geopolitics">地緣結構</a><a href="#sec-myths">島內政治</a><a href="#sec-conclusion">公民對話</a>
+      </nav>
+      <p class="source-note">圖文合輯依上傳漫畫與節目紀要整理，文中的觀點與情境解說保留原稿脈絡。</p>
+    </header>
+
+    <section id="sec-comic" class="comic-reader" aria-labelledby="comic-section-title">
+      <h2 id="comic-section-title">漫畫閱讀</h2>
+      <p class="prose">《為什麼台灣選舉總像亡國之戰？》完整 12 頁，依原稿順序呈現。</p>
+      <div class="comic-controls" role="group" aria-label="漫畫翻頁">
+        <button type="button" data-comic-prev disabled>上一頁</button><button type="button" data-comic-next>下一頁</button>
+        <label for="comic-page-select">跳至頁面</label><select id="comic-page-select"><option value="0">第 1 頁｜餐桌上的選舉焦慮</option><option value="1">第 2 頁｜公開表態的鄰居</option><option value="2">第 3 頁｜動員與日常監督</option><option value="3">第 4 頁｜經濟議題與制度安全感</option><option value="4">第 5 頁｜選票下的認同裂縫</option><option value="5">第 6 頁｜鐘擺與懸在深淵上的繩索</option><option value="6">第 7 頁｜政策上方的大雨傘</option><option value="7">第 8 頁｜同溫層與對話退場</option><option value="8">第 9 頁｜群眾治理與人民作主</option><option value="9">第 10 頁｜意見不同也能做鄰居</option><option value="10">第 11 頁｜回到政策比較</option><option value="11">第 12 頁｜理解焦慮的來處</option></select>
+      </div>
+      <div class="comic-reader-grid">
+        <figure class="comic-art">
+          <button type="button" class="comic-image-button" id="comic-image-open" aria-label="放大目前漫畫頁面"><img id="comic-image" src="assets/comic-01.webp" width="1512" height="2688" alt="漫畫第 1 頁：餐桌上的選舉焦慮" fetchpriority="high"></button>
+          <figcaption>點選漫畫可放大閱讀。放大後可上下與左右滑動。</figcaption>
+        </figure>
+        <aside class="comic-caption" aria-live="polite" aria-atomic="true">
+          <p class="page-label" id="comic-page-label">第 1 頁，共 12 頁</p>
+          <h3 id="comic-page-title">餐桌上的選舉焦慮</h3><p id="comic-page-description">選舉季的政論節目與家人爭論，讓阿哲問起，為什麼每一次投票都被理解成國家存亡的選擇。</p>
+          <button type="button" class="comic-zoom-btn" id="comic-zoom-open">放大漫畫</button>
+          <a id="comic-related-link" class="reader-link" href="#sec-democracy">對照文字：台美民主比較</a>
+        </aside>
+      </div>
+      <div class="comic-controls comic-bottom" role="group" aria-label="漫畫底部翻頁">
+        <button type="button" data-comic-prev disabled>上一頁</button><span class="comic-page-status" id="comic-bottom-status">1 / 12</span><button type="button" data-comic-next>下一頁</button>
+      </div>
+      <a class="reader-link" href="assets/taiwan-election-comic.pdf" download="taiwan-election-comic.pdf">下載漫畫 PDF 閱讀版</a>
+      <noscript><p>完整漫畫也可透過上方 PDF 連結閱讀。</p></noscript>
+    </section>
+
+    <section class="original-overview" id="sec-overview">
+
+      <h2 class="title original-heading">沒有國族焦慮的美國，與「泛政治化」的台灣：在結構性競爭中尋找民主的勇者</h2>
+      <p class="standfirst">
+        為什麼美國選民對選舉普遍冷感，台灣卻把每一次投票都看成國家存亡？當美中在 2018 年走向全面結構性競爭，個體經驗與總體地緣政治之間，為何出現了難以跨越的認知落差？
+      </p>
+
+      <div class="card-grid" aria-label="本集關鍵數據總覽">
+        <article class="figure-card">
+          <span class="index-num">01 / VOTER TURNOUT</span>
+          <div class="value">40%–50% <span style="font-size: 0.6em; color: var(--on-surface-variant);">vs</span> 60%–70%+</div>
+          <div class="fig-label">美台選舉投票率常態對比</div>
+          <p class="fig-note">美國半數選民不常投票；台灣連六成投票率都被視為偏低，政論節目全天候高張力放送。</p>
+        </article>
+        <article class="figure-card">
+          <span class="index-num">02 / SUPPLY CHAIN</span>
+          <div class="value">50%+</div>
+          <div class="fig-label">台灣半導體產業高毛利核心</div>
+          <p class="fig-note">晶片產能與美國 AI 產業深度嵌合，決定了台灣在「去紅供應鏈」時代難以兩邊討好。</p>
+        </article>
+        <article class="figure-card">
+          <span class="index-num">03 / AIR DEFENSE</span>
+          <div class="value">5,000+ <span style="font-size: 0.6em; color: var(--on-surface-variant);">架次/年</span></div>
+          <div class="fig-label">共機干擾識別區與 F-16 伴飛</div>
+          <p class="fig-note">我方以百餘架 F-16 維持「兩架伴飛一架」的常態攔截，破除台灣只是「小螞蟻」的假設。</p>
+        </article>
+        <article class="figure-card">
+          <span class="index-num">04 / PERSONAL LAB</span>
+          <div class="value">-35 kg</div>
+          <div class="fig-label">葉耀元教授的極限熱量赤字實驗</div>
+          <p class="fig-note">從 110 公斤起跑，以「更劇烈的飢餓感超越尼古丁慾望」，同步完成戒菸與減重。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- COLD OPEN: WEIGHT LOSS & RATIONAL MINDSET -->
+    <section class="reveal" aria-label="開場序曲">
+      <details class="inline-details">
+        <summary>
+          <span>序曲插話：政治學家如何用「痛苦覆蓋法」同時減重 35 公斤與戒菸？</span>
+          <span class="tag-chip">點擊展開紀錄</span>
+        </summary>
+        <div class="details-body">
+          <div class="mini-stat">
+            <strong>第 1 階段：2 個月減 20 kg</strong>
+            <p class="prose">為了兌現「40 歲戒菸」的承諾並解決 110 公斤帶來的三高與脂肪肝，葉耀元將減肥視為純粹的「熱量赤字數學題」：每日僅攝取 300 大卡或完全斷食，在極度飢餓下，身體根本無暇想念抽菸，藉此直接切斷 20 年菸癮。</p>
+          </div>
+          <div class="mini-stat">
+            <strong>第 2 階段：1,000 大卡 + 運動再減 15 kg</strong>
+            <p class="prose">發現極端節食導致營養不足後，回調至每日 1,000 大卡並搭配運動練回肌肉，累計減去 35 公斤後停止下探。</p>
+          </div>
+          <div class="mini-stat">
+            <strong>第 3 階段：2,000 大卡常態維持</strong>
+            <p class="prose">戒除過去每天一公升（約 1,000 大卡糖分）的含糖可樂，改採「澱粉 1/3、蛋白質 1/3、蔬果 1/3」配置加上每日運動 1–2 小時，體重穩定在正負兩三公斤內。</p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- SECTION 01: TAIWAN VS US DEMOCRACY -->
+    <section class="narrative-section reveal" id="sec-democracy">
+      <p class="comic-related"><a href="#sec-comic" data-comic-jump="4">對照漫畫第 5 頁：選票下的認同裂縫</a></p>
+      <div class="dossier-bar">
+        <span class="dossier-pill">SECTION 01</span>
+        <span class="dossier-meta">比較政治 ｜ <span class="latin-upper">DEMOCRATIC TEMPERAMENT</span></span>
+      </div>
+      <h2 class="section-title">01｜投票率落差與「正常國家」問號：安全感決定了選民的政治溫度</h2>
+      <p class="section-deck">
+        美國人不會因為換了執政黨而擔心「美利堅合眾國滅亡」；台灣人卻把每一次地方與中央選舉，都推高到國家存亡的臨界點。
+      </p>
+
+      <div class="prose-stack">
+        <p class="prose">
+          在美國聖湯瑪斯大學任教二十年的葉耀元指出，美國「期中選舉」（Midterm Election）的核心意義，是在兩次總統大選之間對執政黨進行一次全國性的期中考：聯邦眾議院 435 席每兩年全面改選，參議院每兩年改選三分之一，加上任期不一（四年或六年）的各州州長改選，形同對總統施政的大型信任投票。
+        </p>
+        <p class="prose">
+          然而，相較於台灣動輒六、七成以上的高投票率，美國的選舉投票率長期僅在四成至五成徘徊，許多總統造勢場合的現場人數甚至不到一百人。這並非美國人不關心生活，而是因為<strong>美國是一個沒有「國族認同危機」的正常國家</strong>——無論民主黨或共和黨執政，美國依然是美國，政治光譜只在經濟稅收、福利分配與外交介入程度之間擺盪。
+        </p>
+        <p class="prose">
+          反觀台灣，由於「台灣究竟是不是一個正常國家」的內部認同始終缺乏共識，產生了深層的<strong>國家不安全感</strong>。藍營支持者擔心投錯黨會走向戰爭與毀滅，綠營支持者則擔心投錯黨會失去主權與自由。這種急迫感讓台灣社會高度「泛政治化」，同時也催生出極高效率的基層監督：從每個電視台下午與晚間各兩檔政論節目，到民意代表與市政府對民眾陳情的即時回應，展現了遠超美國的「人民做主」活力。
+        </p>
+      </div>
+
+      <!-- INTERACTIVE MODULE 1: US vs TAIWAN COMPARISON EXPLORER -->
+      <div class="interactive-panel" aria-label="台美民主體質對照器">
+        <div class="panel-header">
+          <div>
+            <span class="panel-kicker">INTERACTIVE MATRIX // 台美民主光譜與選制對照器</span>
+            <h3 class="panel-title">點擊切換維度，比較華府與台北的政治運作邏輯</h3>
+          </div>
+          <div class="btn-group" role="group" aria-label="比較維度選擇">
+            <button type="button" class="tab-btn is-active" onclick="selectCompareTab('cycle', this)" aria-pressed="true">選制與動員規模</button>
+            <button type="button" class="tab-btn" onclick="selectCompareTab('spectrum', this)" aria-pressed="false">選民板塊與表態文化</button>
+            <button type="button" class="tab-btn" onclick="selectCompareTab('issues', this)" aria-pressed="false">核心議題與國防共識</button>
+            <button type="button" class="tab-btn" onclick="selectCompareTab('media', this)" aria-pressed="false">政論文化與字義解讀</button>
+          </div>
+        </div>
+
+        <div class="split-grid" id="compare-output">
+          <!-- Populated dynamically via JS with initial fallback below -->
+        </div>
+
+        <!-- Visual Voter Spectrum Comparison -->
+        <div class="spectrum-block" aria-label="台美選民結構光譜圖">
+          <div class="spectrum-row">
+            <div class="spectrum-label-row">
+              <span>美國選民結構（國族認同穩固，約六成不熱衷政治擺盪）</span>
+              <span class="dossier-meta">20% 紅 ／ 60% 無感或中間 ／ 20% 藍</span>
+            </div>
+            <div class="spectrum-bar" role="img" aria-label="美國選民比例：紅營 20%、中間及不涉入 60%、藍營 20%">
+              <div class="seg-red" style="width: 20%;">20% 共和黨</div>
+              <div class="seg-mid" style="width: 60%;">60% 低涉入／非固定核心選民</div>
+              <div class="seg-blue" style="width: 20%;">20% 民主黨</div>
+            </div>
+          </div>
+
+          <div class="spectrum-row">
+            <div class="spectrum-label-row">
+              <span>台灣選民結構（國族焦慮驅動，八成選民具明確陣營傾向）</span>
+              <span class="dossier-meta">40% 藍 ／ 20% 白或中間 ／ 40% 綠</span>
+            </div>
+            <div class="spectrum-bar" role="img" aria-label="台灣選民比例：藍營 40%、白營及中間 20%、綠營 40%">
+              <div class="seg-blue" style="width: 40%;">40% 偏藍陣營</div>
+              <div class="seg-mid" style="width: 20%;">20% 白／中間</div>
+              <div class="seg-green" style="width: 40%;">40% 偏綠陣營</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aside-box">
+        <div class="aside-header">
+          <h3 class="aside-title">字義的微妙差異：Democracy 並不完全等於「人民做主」</h3>
+          <span class="tag-chip">詞源筆記</span>
+        </div>
+        <p class="prose">
+          葉耀元提醒，英文 <em>Democracy</em> 源自希臘文 <em>demos</em>（群眾）與治理制度的結合，本義是「群眾一起參與治理國家的制度」——在兩千多年前的雅典城邦，公民只有數百人，市長與部會首長甚至是用無薪抽籤輪流擔任的「公共服務」。然而中文翻譯成「民主」二字，在直覺上帶來極強的「人民做主」授權感，讓台灣選民更理直氣壯地時刻監督政府與政治人物。
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 02: US-CHINA-TAIWAN STRUCTURAL COMPETITION -->
+    <section class="narrative-section reveal" id="sec-geopolitics">
+      <div class="dossier-bar">
+        <span class="dossier-pill">SECTION 02</span>
+        <span class="dossier-meta">地緣經濟 ｜ <span class="latin-upper">STRUCTURAL RIVALRY</span></span>
+      </div>
+      <h2 class="section-title">02｜從交往走向對抗：2018 年美中結構翻轉後，台灣不再有「兩手策略」的模糊空間</h2>
+      <p class="section-deck">
+        一般民眾常拿馬英九時期的陸客收益、或 2000 年代的中國電影對比當下，卻忽略了改變兩岸互動的真正引擎，是北京內部的極權收緊與華府的兩黨共識。
+      </p>
+
+      <div class="prose-stack">
+        <p class="prose">
+          台灣社會流傳著各種「疑美論」，認為美國只是想利用台灣當棋子，甚至會逼迫台灣上戰場。葉耀元直言，美國並不是出於慈善，更沒有打算將台灣納入「美國第 51 州」（那只會立即引發中共軍事攤牌）。美國的核心國家利益非常明確：<strong>確保在印太戰略區持續領先中國</strong>。
+        </p>
+        <p class="prose">
+          這套戰略依賴兩大支柱：第一，<strong>科技與 AI 供應鏈</strong>——美國人工智慧產業離不開台灣的先進晶片製程；第二，<strong>第一島鏈地理防線</strong>——若台灣被中國拿下，未來中國的核子潛艦便能從水深港闊的台東直接下潛進入太平洋，美國將難以追蹤，下一次浮出水面可能已在舊金山外海；反之，只要台灣維持自主，美日菲便能在第一島鏈區段進行有效攔截。
+        </p>
+      </div>
+
+      <!-- SVG SCHEMATIC: FIRST ISLAND CHAIN & INDO-PACIFIC LOGIC -->
+      <div class="schematic-card">
+        <div class="aside-header">
+          <h3 class="aside-title">第一島鏈戰略與雙支柱示意：美國為何必須維持台灣自主性？</h3>
+          <span class="tag-chip">戰略結構圖解</span>
+        </div>
+        <p class="scroll-hint">示意圖可左右滑動查看完整內容</p><div class="schematic-scroll" role="region" tabindex="0" aria-label="第一島鏈示意圖，可左右滑動"><svg class="schematic-svg" viewBox="0 0 820 260" role="img" aria-label="第一島鏈封鎖線與太平洋深水潛艦航道示意圖" aria-hidden="false">
+          <rect x="0" y="0" width="820" height="260" rx="6" fill="var(--background)" stroke="var(--outline-variant)" stroke-width="1"></rect>
+          <!-- Regions -->
+          <rect x="24" y="28" width="180" height="204" rx="4" fill="var(--surface-container)" stroke="var(--outline-variant)" stroke-width="1"></rect>
+          <text x="40" y="54" fill="var(--on-surface)" font-size="14" font-weight="700" font-family="var(--font-headline)">中國沿海與近海</text>
+          <text x="40" y="76" fill="var(--on-surface-variant)" font-size="12" font-family="var(--font-body)">淺水大陸棚，潛艦出港</text>
+          <text x="40" y="94" fill="var(--on-surface-variant)" font-size="12" font-family="var(--font-body)">易受聲納與反潛網偵測</text>
+          <rect x="40" y="130" width="148" height="76" rx="4" fill="var(--surface-container-low)" stroke="var(--data-4)" stroke-width="1.5"></rect>
+          <text x="52" y="156" fill="var(--data-4)" font-size="12" font-weight="700" font-family="var(--font-label)">2013–2018 戰略轉向</text>
+          <text x="52" y="176" fill="var(--on-surface)" font-size="12" font-family="var(--font-body)">一帶一路與軍力擴張</text>
+          <text x="52" y="194" fill="var(--on-surface)" font-size="12" font-family="var(--font-body)">挑戰美國既有霸權</text>
+
+          <!-- First Island Chain -->
+          <line x1="295" y1="22" x2="295" y2="238" stroke="var(--data-1)" stroke-width="3" stroke-dasharray="6 4"></line>
+          <rect x="235" y="26" width="120" height="36" rx="4" fill="var(--data-1)"></rect>
+          <text x="295" y="49" text-anchor="middle" fill="var(--on-primary)" font-size="12" font-weight="600" font-family="var(--font-body)">日本琉球群島</text>
+
+          <rect x="225" y="92" width="140" height="78" rx="4" fill="var(--primary-container)" stroke="var(--outline)" stroke-width="1.5"></rect>
+          <text x="295" y="117" text-anchor="middle" fill="var(--on-primary-container)" font-size="14" font-weight="700" font-family="var(--font-headline)">台灣（戰略鎖鑰）</text>
+          <text x="295" y="137" text-anchor="middle" fill="var(--on-primary-container)" font-size="11.5" font-weight="600" font-family="var(--font-body)">1. AI 與先進晶片核心</text>
+          <text x="295" y="155" text-anchor="middle" fill="var(--on-primary-container)" font-size="11.5" font-weight="600" font-family="var(--font-body)">2. 台東深水外海防線</text>
+
+          <rect x="235" y="196" width="120" height="36" rx="4" fill="var(--data-1)"></rect>
+          <text x="295" y="219" text-anchor="middle" fill="var(--on-primary)" font-size="12" font-weight="600" font-family="var(--font-body)">菲律賓群島</text>
+
+          <!-- Arrows showing containment vs breakthrough -->
+          <path d="M 190 132 L 220 132" stroke="var(--data-4)" stroke-width="2.5" marker-end="url(#arrow-red)"></path>
+          <path d="M 372 132 L 560 132" stroke="var(--data-4)" stroke-width="2" stroke-dasharray="4 4"></path>
+          <text x="466" y="118" text-anchor="middle" fill="var(--data-4)" font-size="12" font-weight="600" font-family="var(--font-body)">若防線破口：深水潛艦直入太平洋</text>
+          <text x="466" y="152" text-anchor="middle" fill="var(--data-1)" font-size="12" font-weight="600" font-family="var(--font-body)">現況：於第一島鏈中段進行攔截</text>
+
+          <!-- US / Pacific -->
+          <rect x="576" y="28" width="220" height="204" rx="4" fill="var(--secondary-tint)" stroke="var(--secondary)" stroke-width="1"></rect>
+          <text x="594" y="54" fill="var(--secondary)" font-size="14" font-weight="700" font-family="var(--font-headline)">太平洋與美國本土</text>
+          <text x="594" y="78" fill="var(--on-surface)" font-size="12" font-family="var(--font-body)">終端市場與科技安全核心</text>
+          <rect x="594" y="100" width="184" height="50" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1"></rect>
+          <text x="606" y="121" fill="var(--on-surface)" font-size="12" font-weight="600" font-family="var(--font-body)">舊金山外海潛在威脅</text>
+          <text x="606" y="139" fill="var(--on-surface-variant)" font-size="11.5" font-family="var(--font-body)">東部深海一旦失守將難以追蹤</text>
+          <rect x="594" y="164" width="184" height="50" rx="4" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1"></rect>
+          <text x="606" y="185" fill="var(--on-surface)" font-size="12" font-weight="600" font-family="var(--font-body)">亞利桑那晶片聚落</text>
+          <text x="606" y="203" fill="var(--on-surface-variant)" font-size="11.5" font-family="var(--font-body)">台積電外移帶動全美最高密度手搖飲區</text>
+
+          <defs>
+            <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--data-4)"></path>
+            </marker>
+          </defs>
+        </svg></div>
+      </div>
+
+      <!-- INTERACTIVE MODULE 2: MACRO VS MICRO TIMELINE & SUPPLY CHAIN -->
+      <div class="interactive-panel" aria-label="美中台結構轉折與個體體感落差互動檢視">
+        <div class="panel-header">
+          <div>
+            <span class="panel-kicker">INTERACTIVE TIMELINE // 總體結構 vs. 個體經驗（2000–2026）</span>
+            <h3 class="panel-title">為什麼「總體論述」很難說服「個人生活記憶」？</h3>
+          </div>
+          <span class="tag-chip">點擊年份階段</span>
+        </div>
+
+        <div class="era-track" role="group" aria-label="美中台關係演變階段">
+          <button type="button" class="era-btn is-active" onclick="selectEra(0, this)" aria-pressed="true">
+            <span class="era-year">1990s–2012</span>
+            <span class="era-name">市場交往與兩手紅利</span>
+          </button>
+          <button type="button" class="era-btn" onclick="selectEra(1, this)" aria-pressed="false">
+            <span class="era-year">2013–2017</span>
+            <span class="era-name">習近平內控與言論收緊</span>
+          </button>
+          <button type="button" class="era-btn" onclick="selectEra(2, this)" aria-pressed="false">
+            <span class="era-year">2018–2022</span>
+            <span class="era-name">貿易戰與去紅供應鏈</span>
+          </button>
+          <button type="button" class="era-btn" onclick="selectEra(3, this)" aria-pressed="false">
+            <span class="era-year">2024–2026</span>
+            <span class="era-name">兩黨共識與選後新常態</span>
+          </button>
+        </div>
+
+        <div class="split-grid" id="era-output">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Supply Chain Thought Experiment -->
+        <div class="sim-strip">
+          <div class="sim-header">
+            <div>
+              <span class="panel-kicker" style="margin-bottom: var(--space-xs);">THOUGHT EXPERIMENT // 產業結構壓力測試</span>
+              <strong>如果台灣是「農業大國」vs. 現實的「半導體島」，買家結構會如何改變？</strong>
+            </div>
+            <div class="btn-group" role="group" aria-label="產業假設切換">
+              <button type="button" class="tab-btn is-active" onclick="selectEconomy('semi', this)" aria-pressed="true">現實：半導體 50%+ 毛利</button>
+              <button type="button" class="tab-btn" onclick="selectEconomy('agri', this)" aria-pressed="false">假設：農產品出口大國</button>
+            </div>
+          </div>
+          <p class="prose" id="economy-output" style="max-width: none; font-size: 0.95rem;"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: DOMESTIC POLITICS, DISINFO & DEFENSE MYTHS -->
+    <section class="narrative-section reveal" id="sec-myths">
+      <p class="comic-related"><a href="#sec-comic" data-comic-jump="6">對照漫畫第 7 頁：政策上方的大雨傘</a></p>
+      <div class="dossier-bar">
+        <span class="dossier-pill">SECTION 03</span>
+        <span class="dossier-meta">島內政治與國防認知 ｜ <span class="latin-upper">ASYMMETRY &amp; MYTHS</span></span>
+      </div>
+      <h2 class="section-title">03｜當中間選民被「中華民國台灣」吸納：同溫層、假訊息與失衡的避戰論述</h2>
+      <p class="section-deck">
+        當民進黨向中間靠攏、喊出「中華民國台灣」，國民黨失去了原本的論述空間，轉而以「避戰和平」與「大象踩螞蟻」作為說服選民的前提。
+      </p>
+
+      <div class="prose-stack">
+        <p class="prose">
+          在美國的初選制度下，候選人必須先通過黨內基層投票，導致「溫和派反成叛徒」，共和黨越推越右、民主黨越推越左。台灣的政黨競爭則呈現另一種位移：民進黨自 2016 年以來持續往中間靠攏，吸納了「中華民國台灣」的符號空間。這讓國民黨陷入兩難——因為在北京眼中，只要不談統一，「中華民國」同樣等同於台獨。於是部分藍營政治人物選擇只談市政，另一部分則將籌碼押在「唯有我能與北京對話、才能避戰」的和平訴求上。
+        </p>
+        <p class="prose">
+          與此同時，社群演算法與同溫層效應讓資訊極度不對稱。節目中特別拆解選舉後期突然冒出的「索羅斯陰謀論」：這套在美國 X（Twitter）上早已退燒六年的陰謀論，並未全面攻擊民進黨（不像核能或光電能同時燒到南北縣市），而是像藍天裡憑空出現般，精準鎖定曾獲開放社會資源的沈伯洋進行認知作戰。
+        </p>
+      </div>
+
+      <!-- INTERACTIVE MODULE 3: MYTH BUSTER -->
+      <div class="interactive-panel" aria-label="台海政論四大迷思檢驗台">
+        <div class="panel-header">
+          <div>
+            <span class="panel-kicker">FACT &amp; LOGIC CHECK // 迷思檢驗台</span>
+            <h3 class="panel-title">點選節目中拆解的四個高頻命題，對照「話術直覺」與「客觀現實」</h3>
+          </div>
+        </div>
+
+        <div class="myth-selector" role="group" aria-label="迷思命題選單">
+          <button type="button" class="myth-btn is-active" onclick="selectMyth(0, this)" aria-pressed="true">
+            <span class="myth-idx">01</span>
+            <span class="myth-label">「中國是大象、台灣是螞蟻，軍購 0 元跟 1,000 億沒差別？」</span>
+          </button>
+          <button type="button" class="myth-btn" onclick="selectMyth(1, this)" aria-pressed="false">
+            <span class="myth-idx">02</span>
+            <span class="myth-label">「不靠美國也不靠中國，台灣自己走中立路線行不行？」</span>
+          </button>
+          <button type="button" class="myth-btn" onclick="selectMyth(2, this)" aria-pressed="false">
+            <span class="myth-idx">03</span>
+            <span class="myth-label">「為什麼選舉後期會突然爆出『索羅斯陰謀論』？」</span>
+          </button>
+          <button type="button" class="myth-btn" onclick="selectMyth(3, this)" aria-pressed="false">
+            <span class="myth-idx">04</span>
+            <span class="myth-label">「沒統一也沒獨立，所以『統獨是假議題』嗎？」</span>
+          </button>
+        </div>
+
+        <div class="evidence-grid" id="myth-output">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- SUMMARY TABLE OF PARTY DYNAMICS -->
+      <p class="scroll-hint">比較表可左右滑動查看完整內容</p><div class="briefing-table-wrap" role="region" tabindex="0" aria-label="陣營比較表，可左右滑動">
+        <table class="briefing-table">
+          <thead>
+            <tr>
+              <th>陣營／維度</th>
+              <th>核心戰略與話術定位</th>
+              <th>背後的結構制約與盲點</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>民進黨（執政光譜）</td>
+              <td>向中間選民靠攏，主打「中華民國台灣」與「自我保護才能維持和平」。</td>
+              <td>須持續向民眾解釋美中結構競爭，但總體論述難以直接消弭個體對過去陸客／中國紅利的懷念。</td>
+            </tr>
+            <tr>
+              <td>國民黨（在野光譜）</td>
+              <td>主打「我能溝通、能避戰」，透過雙城論壇與對中接觸凸顯與執政黨的差異。</td>
+              <td>中間論述空間被壓縮；「親美友中」兩手策略已與 2018 後的去紅供應鏈現實脫節。</td>
+            </tr>
+            <tr>
+              <td>美國政黨政治</td>
+              <td>初選機制篩選出更極端的候選人；但兩黨對「維持 1.12–1.15 兆美元軍費」與抗中競爭具備高度共識。</td>
+              <td>部分選民對民主滿意度隨「不喜歡的執政黨上台」而下降，呈現高度政黨認同（Party ID）驅動。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 04: DISCOURSE DECODER & CLOSING "BRAVE CITIZENS" -->
+    <section class="narrative-section reveal" id="sec-conclusion">
+      <p class="comic-related"><a href="#sec-comic" data-comic-jump="7">對照漫畫第 8 頁：同溫層與對話退場</a></p>
+      <div class="dossier-bar">
+        <span class="dossier-pill">SECTION 04</span>
+        <span class="dossier-meta">公民對話與結語 ｜ <span class="latin-upper">POLITICS &amp; COURAGE</span></span>
+      </div>
+      <h2 class="section-title">04｜「政治歸政治」不是超然中立，而是一面優雅退場的白旗</h2>
+      <p class="section-deck">
+        當有人在爭辯中途拋出「政治歸政治」，他其實正試圖將政治定義為骯髒的事物，並掩飾自己無法反駁對方的困境。
+      </p>
+
+      <div class="prose-stack">
+        <p class="prose">
+          在訪談尾聲，主持人問到台灣人最常掛在嘴邊的一句話：「政治歸政治，音樂／體育／生活歸生活」。葉耀元一針見血地拆穿這句話的語用功能：一個心中沒有政治意識的人，根本講不出「政治歸政治」；真正講出這五個字的人，往往是在討論中遇到無法反駁的論點，卻又不想承認自己錯了，只好透過暗示「政治很骯髒、我不屑談」，來完成一次體面的退場。
+        </p>
+      </div>
+
+      <!-- INTERACTIVE MODULE 4: DISCOURSE DECODER -->
+      <div class="decoder-box" aria-label="「政治歸政治」話語解碼器">
+        <div class="aside-header">
+          <div>
+            <span class="panel-kicker" style="margin-bottom: var(--space-xs);">DISCOURSE DECODER // 話語潛台詞解碼器</span>
+            <h3 class="aside-title">點選日常對話中的常見句型，看見表層語氣與實際訊號</h3>
+          </div>
+          <div class="btn-group" role="group" aria-label="話語句型選擇">
+            <button type="button" class="tab-btn is-active" onclick="selectPhrase(0, this)" aria-pressed="true">「政治歸政治」</button>
+            <button type="button" class="tab-btn" onclick="selectPhrase(1, this)" aria-pressed="false">「音樂歸音樂」</button>
+            <button type="button" class="tab-btn" onclick="selectPhrase(2, this)" aria-pressed="false">「我們只聊市政不談國家定位」</button>
+          </div>
+        </div>
+        <div class="decoder-result" id="phrase-output">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <blockquote class="pull-quote">
+        <p>「我們需要的不是『一個勇者』，而是很多個勇者，一起帶領著台灣穩住這條船。」</p>
+        <cite>—— 葉耀元（推薦《葬送的芙莉蓮》主題曲〈勇者〉，期許選民支持「正面選戰」）</cite>
+      </blockquote>
+
+      <div class="prose-stack">
+        <p class="prose">
+          要讓台灣的健保、國防與外交討論回歸理性政策本身，理論上有一個解方：讓兩大黨都願意接受「中華民國台灣」或對等尊嚴交流的共識底線（例如七、八成民意的共識局），將所有選舉轉化為就事論事的<strong>「正面選戰」</strong>。雖然在外部環境與國族認同尚未完全定型前，這條泥沼並不容易在短期內跳脫，但這並不意味著公民無能為力。
+        </p>
+        <p class="prose">
+          正如葉耀元最後點播給聽眾的動畫《葬送的芙莉蓮》主題曲〈勇者〉（YOASOBI）：不論你投給的候選人最終贏了還是輸了，只要你願意走出同溫層的無奈、拒絕用「政治歸政治」逃避思考、並在每一次投票與公共討論中行使公民權利，你就是穩住台灣這條船的其中一位「勇者」。
+        </p>
+      </div>
+
+      <footer class="source-footer">
+        <strong>資料來源與節目出處</strong>
+        <span>本合輯同時納入上傳漫畫《為什麼台灣選舉總像亡國之戰？》全部 12 頁。漫畫圖像依原頁面保留，頁面簡介為閱讀導引。</span>
+        <span>本紀要內容完全整理自 YouTube 頻道「台灣通勤第一品牌」節目《EP607 不政歸研究室 ft. 葉耀元》逐字稿（主持人：李毅誠、張家倫；來賓：美國聖湯瑪斯大學國際研究講座教授兼系主任 葉耀元）。</span>
+        <span>註：本頁面專注於訪談主軸之政治學、地緣戰略、公共論述與個人自律分享整理；節目開頭約七分鐘之商業贊助業配段落未納入政治分析主文。</span>
+      </footer>
+    </section>
+  </main>
+
+
+  <dialog id="comic-dialog" aria-labelledby="comic-dialog-title">
+    <div class="zoom-toolbar">
+      <h2 id="comic-dialog-title">漫畫第 1 頁</h2>
+      <button type="button" id="comic-dialog-close">關閉</button>
+      <label for="comic-zoom-select">縮放</label>
+      <select id="comic-zoom-select"><option value="100">符合寬度</option><option value="150">150%</option><option value="200" selected>200%</option><option value="300">300%</option></select>
+    </div>
+    <div class="zoom-stage" id="comic-zoom-stage" tabindex="0" aria-label="放大漫畫，可上下與左右滑動"><img id="comic-zoom-image" src="assets/comic-01.webp" width="1512" height="2688" alt="漫畫第 1 頁：餐桌上的選舉焦慮"></div>
+    <p class="zoom-help">滑動查看細節，按 Esc 或「關閉」返回。</p>
+  </dialog>
+
+  <script>
+
+    // Combined comic reader. Only the selected page is requested.
+    const comicPages = [{"page": 1, "title": "餐桌上的選舉焦慮", "description": "選舉季的政論節目與家人爭論，讓阿哲問起，為什麼每一次投票都被理解成國家存亡的選擇。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-01.webp", "width": 1512, "height": 2688}, {"page": 2, "title": "公開表態的鄰居", "description": "漫畫把場景轉到休士頓。鄰居公開擺放候選人看板，帶出台美政治表態文化的對照。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-02.webp", "width": 1512, "height": 2688}, {"page": 3, "title": "動員與日常監督", "description": "漫畫以造勢場合與道路陳情為例，呈現兩地公民參與和政治涉入程度的差異。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-03.webp", "width": 1512, "height": 2688}, {"page": 4, "title": "經濟議題與制度安全感", "description": "本頁將美國選舉描繪成經濟與稅制的擺盪，並用穩固地基比喻國家認同。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-04.webp", "width": 1512, "height": 2688}, {"page": 5, "title": "選票下的認同裂縫", "description": "藍綠雙方對國家未來的不同擔憂，是漫畫解釋選舉焦慮的核心線索。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-05.webp", "width": 1512, "height": 2688}, {"page": 6, "title": "鐘擺與懸在深淵上的繩索", "description": "漫畫用兩種鐘擺比較政黨輪替，一種連著穩固鐵鍊，另一種擔心繩索斷裂。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-06.webp", "width": 1512, "height": 2688}, {"page": 7, "title": "政策上方的大雨傘", "description": "健保與國防等政策，被放在統獨和國家認同框架下討論，對應文字紀要中的泛政治化。", "section": "sec-myths", "sectionName": "島內政治與國防認知", "src": "assets/comic-07.webp", "width": 1512, "height": 2688}, {"page": 8, "title": "同溫層與對話退場", "description": "資訊圈之間的高牆，以及「政治歸政治」這句話，在漫畫中被用來討論彼此不信任和對話中斷。", "section": "sec-conclusion", "sectionName": "公民對話", "src": "assets/comic-08.webp", "width": 1512, "height": 2688}, {"page": 9, "title": "群眾治理與人民作主", "description": "本頁借用 Democracy 的語意對照，描寫台灣選民的參與感和監督意識。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-09.webp", "width": 1512, "height": 2688}, {"page": 10, "title": "意見不同也能做鄰居", "description": "漫畫回到休士頓草坪，延續國家安全感與公開政治表態之間的關係。", "section": "sec-democracy", "sectionName": "台美民主比較", "src": "assets/comic-10.webp", "width": 1512, "height": 2688}, {"page": 11, "title": "回到政策比較", "description": "漫畫提出對國家定位形成共識的想像，期待選戰能把討論帶回健保與住宅等具體政策。", "section": "sec-conclusion", "sectionName": "公民對話", "src": "assets/comic-11.webp", "width": 1512, "height": 2688}, {"page": 12, "title": "理解焦慮的來處", "description": "結尾用「未定的鋼索、統獨大傘、集體不安全感」整理主線，收回阿哲的日常生活。", "section": "sec-conclusion", "sectionName": "公民對話", "src": "assets/comic-12.webp", "width": 1512, "height": 2688}];
+    let comicPageIndex = 0;
+    const comicDialog = document.getElementById('comic-dialog');
+    function showComicPage(index) {
+      const next = Number(index);
+      if (!Number.isInteger(next) || next < 0 || next >= comicPages.length) return;
+      comicPageIndex = next;
+      const page = comicPages[next];
+      const alt = `漫畫第 ${page.page} 頁：${page.title}`;
+      for (const id of ['comic-image', 'comic-zoom-image']) {
+        const image = document.getElementById(id);
+        if (image.getAttribute('src') !== page.src) image.src = page.src;
+        image.alt = alt;
+      }
+      document.getElementById('comic-page-select').value = String(next);
+      document.getElementById('comic-page-label').textContent = `第 ${page.page} 頁，共 ${comicPages.length} 頁`;
+      document.getElementById('comic-page-title').textContent = page.title;
+      document.getElementById('comic-page-description').textContent = page.description;
+      document.getElementById('comic-bottom-status').textContent = `${page.page} / ${comicPages.length}`;
+      document.getElementById('comic-dialog-title').textContent = `漫畫第 ${page.page} 頁：${page.title}`;
+      const related = document.getElementById('comic-related-link');
+      related.href = '#' + page.section;
+      related.textContent = '對照文字：' + page.sectionName;
+      document.querySelectorAll('[data-comic-prev]').forEach(button => button.disabled = next === 0);
+      document.querySelectorAll('[data-comic-next]').forEach(button => button.disabled = next === comicPages.length - 1);
+      document.getElementById('comic-zoom-stage').scrollTo(0, 0);
+    }
+    document.querySelectorAll('[data-comic-prev]').forEach(button => button.addEventListener('click', () => showComicPage(comicPageIndex - 1)));
+    document.querySelectorAll('[data-comic-next]').forEach(button => button.addEventListener('click', () => showComicPage(comicPageIndex + 1)));
+    document.getElementById('comic-page-select').addEventListener('change', event => showComicPage(event.target.value));
+    document.querySelectorAll('[data-comic-jump]').forEach(link => link.addEventListener('click', () => showComicPage(link.dataset.comicJump)));
+    function openComicDialog() {
+      comicDialog.showModal();
+      document.getElementById('comic-zoom-stage').scrollTo(0, 0);
+    }
+    document.getElementById('comic-image-open').addEventListener('click', openComicDialog);
+    document.getElementById('comic-zoom-open').addEventListener('click', openComicDialog);
+    document.getElementById('comic-dialog-close').addEventListener('click', () => comicDialog.close());
+    document.getElementById('comic-zoom-select').addEventListener('change', event => {
+      document.getElementById('comic-zoom-image').style.width = event.target.value + '%';
+      document.getElementById('comic-zoom-stage').scrollTo(0, 0);
+    });
+    comicDialog.addEventListener('close', () => document.getElementById('comic-zoom-open').focus());
+
+    // 1. Comparison Matrix Data
+    const compareData = {
+      cycle: {
+        usTitle: `兩年一小考、任期交錯的制衡機制`,
+        usBody: `美國眾議院 435 席每兩年全面改選；參議院一任六年，每兩年改選三分之一；各州州長則依州法訂為四年或六年。期中選舉（Midterm）發生在兩次總統大選之間，本質上是檢驗現任總統與執政黨是否仍獲民意信任的全國性民調。`,
+        usPoints: [
+          `投票率常態僅 40%–50%，多數公民對選舉冷感`,
+          `總統級造勢場合也常只有約 100 人在學校大禮堂舉行`,
+          `大型造勢需高度動員才能填滿畫面`
+        ],
+        twTitle: `九合一地方大選與國家存亡動員`,
+        twBody: `台灣體制歷經修正後與美國更為接近，每兩年在兩次總統大選之間舉行「九合一選舉」。雖然形式上屬於地方與市政選舉，但因國族定位未決，選戰張力往往被直接拉高到中央執政信任與國家路線的層次。`,
+        twPoints: [
+          `投票率常態達 60%–70% 以上，六成已被視為偏低`,
+          `從地方議員到總統大選皆高度動員、場場爆滿`,
+          `每場選舉都被視為決定台灣未來的關鍵轉折`
+        ]
+      },
+      spectrum: {
+        usTitle: `門前公開插旗，卻有六成選民不在意`,
+        usBody: `在美國觀察二十年，支持者極樂意公開政治表態——自家門前草坪會直接插滿支持的總統、參眾議員、州長乃至地方法官候選人名牌。即便身處深紅州支持民主黨、或深藍州支持共和黨，鄰里間也視為個人自由。`,
+        usPoints: [
+          `核心原因：投給誰「美國都還是美國」，不會發生國家質變`,
+          `兩黨核心基本盤各約兩成，其餘約六成選民對政治冷感`,
+          `初選由基層黨員投票，導致保守更保守、自由更自由`
+        ],
+        twTitle: `高度焦慮下的政治表態壓力`,
+        twBody: `台灣約四成偏藍、四成偏綠，剩下兩成在白營與中間選民之間游移。正因為兩邊都深信「投錯人國家就會滅亡」，日常生活反而常出現迴避衝突或害怕被貼標籤的心理壓力，同溫層越築越厚。`,
+        twPoints: [
+          `綠營與藍營同樣承受高度「亡國感」與不安全感`,
+          `社群媒體興起加上認知作戰實驗場，加速同溫層極化`,
+          `民主指標評鑑中，台灣在公民參與度上實際高於美國`
+        ]
+      },
+      issues: {
+        usTitle: `一切向錢看：經濟、減稅與霸權軍費`,
+        usBody: `身為資本主義走到極致的國家，美國選民投票最核心的考量只有「現在經濟好不好、誰能讓我口袋變深」。是否該課富人稅進行再分配，或減稅讓市場自由發展，才是兩黨真正擺盪的主戰場。`,
+        usPoints: [
+          `國防預算高達 1.12–1.15 兆美元級距，兩黨無人敢大砍`,
+          `逾五成民眾理解「美國霸權建立在強大軍力之上」`,
+          `外交爭論焦點不在「要不要強」，而在「要多積極介入他國」`
+        ],
+        twTitle: `所有政策都被籠罩在「統獨與定位」傘下`,
+        twBody: `雖然許多人同意健保、市政與教育應該好好討論，但在台灣，最上層的國族認同與「如何維持現狀」那把大雨傘只要沒拿開，底下所有國防、外交甚至能源政策，最終都會被拉回親美或親中的陣營對決。`,
+        twPoints: [
+          `台灣社會對「是否要降低軍費、避免激怒中國」存在較大比例的內部分歧`,
+          `美國民眾罕見將航母與教育經費對立到選票決斷；台灣則常成為主要攻防`,
+          `「維持現狀」四字背後，藍綠對操作路徑存在根本落差`
+        ]
+      },
+      media: {
+        usTitle: `晚間一檔嚴肅對話與五天沒人修的馬路`,
+        usBody: `美國僅有 CNN 或 Fox News 等少數頻道在晚間安排一檔相對嚴肅的政論時段。一般民眾除了繳稅之外很少與政府打交道，若向市府通報馬路破損，等五天沒人理會是常態。`,
+        usPoints: [
+          `約六成多美國民眾在民調中肯定民主，但常隨「討厭的人執政」而波動`,
+          `對多數人而言，Democracy 是遙遠的制衡制度而非日常互動`,
+          `政治歸政治在美國很少需要靠「冷漠」來保護人際關係`
+        ],
+        twTitle: `全天候四檔政論與「隨傳隨到」的民意監督`,
+        twBody: `台灣每家新聞台週一到週五下午兩檔、晚上兩檔（由不同主持人接力），週末還有專屬節目，連「宅知道」討論漫畫《純情房東俏房客》或手遊《公主連結》都能在政論節目分析兩小時。`,
+        twPoints: [
+          `幾乎每位立委都有粉專，民眾留言或致電市府往往迅速獲得處理`,
+          `不論藍綠白支持者，對「民主制度本身」的支持比例都高於美國`,
+          `過度有效率且無時無刻監督政府的民主，正是台灣人「愛國」的體現`
+        ]
+      }
+    };
+
+    function selectCompareTab(key, btnEl) {
+      const data = compareData[key];
+      if (!data) return;
+
+      const container = document.getElementById('compare-output');
+      if (!container) return;
+
+      const buttons = document.querySelectorAll('#sec-democracy .tab-btn');
+      buttons.forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+      if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+      const usList = data.usPoints.map(function (p) { return `<li>${p}</li>`; }).join('');
+      const twList = data.twPoints.map(function (p) { return `<li>${p}</li>`; }).join('');
+
+      container.innerHTML = `
+        <article class="compare-box is-focal">
+          <div class="compare-country">
+            <span>UNITED STATES // 美國視角</span>
+            <span>常態民主國家</span>
+          </div>
+          <h4 class="compare-headline">${data.usTitle}</h4>
+          <p class="compare-text">${data.usBody}</p>
+          <ul class="compare-list">${usList}</ul>
+        </article>
+        <article class="compare-box is-gold">
+          <div class="compare-country">
+            <span>TAIWAN // 台灣視角</span>
+            <span>主權焦慮與高參與</span>
+          </div>
+          <h4 class="compare-headline">${data.twTitle}</h4>
+          <p class="compare-text">${data.twBody}</p>
+          <ul class="compare-list">${twList}</ul>
+        </article>
+      `;
+    }
+
+    // 2. Era Timeline Data (Macro vs Micro)
+    const eras = [
+      {
+        macroTag: `華府與北京的黃金交往假設`,
+        macroTitle: `「世界工廠」與馬斯洛民主化預期`,
+        macroText: `從 1990 年代末期到 2012 年前後，美國的戰略假設是「讓中國發展工業、吸收外資並融入市場」。政治學經驗顯示，當人民滿足溫飽後，繳越多稅就會要求更多權利與自由化（如同台灣過去的民主化路徑），美國一度相信中國會越變越像西方。`,
+        microTag: `台灣民間的親身記憶（為什麼覺得以前很好？）`,
+        microTitle: `《讓子彈飛》的尺度、無審查動漫與兩岸紅利`,
+        microText: `這一代台灣人在 2000 年代初見證過中國相對寬鬆的言論與文化空間——看得到未遭嚴格封殺的漢化漫畫小說，也看得到《讓子彈飛》這類富含政治隱喻與思辨空間的電影；台商在中國設廠再銷往美國，陸客赴台觀光讓許多基層業者荷包滿滿。`
+      },
+      {
+        macroTag: `2013 年北京權力結構質變`,
+        macroTitle: `把「國家之手」伸進口袋與內網封堵`,
+        macroText: `習近平上台後深知經濟發展可能催生民主化反抗，並危及共產黨統治與既得權貴利益，因此逆轉開放路線：自 2013 年起將網際網路徹底變成「內網」、收緊言論與外資空間，並透過「大撒幣」與一帶一路建立強烈國族主義以鞏固政權。`,
+        microTag: `時間重疊造成的歸因錯覺`,
+        microTitle: `「一定是換黨執政才沒得賺？」`,
+        microText: `曾於 2000 年代在中國經商或消費文化產品的台灣人，因不再處於中國現場，往往只察覺到兩岸交流與觀光同步萎縮，進而將原因歸咎於台灣政黨輪替（「馬英九可以賺、蔡英文上台就賺不了」），忽略了是北京內部先關上了門與文化產出鎖死。`
+      },
+      {
+        macroTag: `2018 年美中貿易戰引爆結構重組`,
+        macroTitle: `「去紅供應鏈」成為跨黨派共識`,
+        macroText: `美國確認中國無意民主化且企圖取代世界霸權後，2018 年全面展開結構性競爭——這不是單一總統或單一政黨的政策，而是民主與共和兩黨的共同路線。原本在中國組裝的主機板與零組件，被強制要求移往墨西哥、馬來西亞、越南、台灣或美國本土。`,
+        microTag: `台商撤離與產業重洗牌`,
+        microTitle: `不是台商想走，而是終端買家不准在中國製造`,
+        microText: `許多人誤以為廠商撤出中國純屬政治表態，實則夾雜了中國勞動成本上升、自動化取代人力等約七成的經濟考量，以及無法違逆的「美中結構性大框架」——因為最後的消費終端市場依然掌握在美國手中。`
+      },
+      {
+        macroTag: `2024–2026 兩極對峙定型`,
+        macroTitle: `兩手策略失效：親美或親中的單選題`,
+        macroText: `在雙極競爭架構下，過去「不信美也不信中，但兩邊錢都賺」的模糊空間已經消失。美國透過台積電赴亞利桑那設廠與 AI 算力聯盟，把台灣晶片深度嵌合進美國經濟命脈；同時緊盯第一島鏈防衛線，防止印太權力天平傾斜。`,
+        microTag: `個人經驗與總體論述的持續拉鋸`,
+        microTitle: `「疑美」情緒為什麼總是導向「親中」？`,
+        microText: `當在野陣營繼續向選民推銷過往的「親美友中」兩手策略，受困於個人懷舊經驗的民眾便容易產生共鳴；但在供應鏈與買家現實下，一旦選擇與美國脫鉤，世界上唯一承接得了台灣產能的替代買家（Alternative Buyer）就只剩下中國。`
+      }
+    ];
+
+    function selectEra(idx, btnEl) {
+      const item = eras[idx];
+      if (!item) return;
+
+      const output = document.getElementById('era-output');
+      if (!output) return;
+
+      const buttons = document.querySelectorAll('.era-btn');
+      buttons.forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+      if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+      output.innerHTML = `
+        <article class="compare-box is-focal">
+          <div class="compare-country">
+            <span>MACRO STRUCTURE // 總體地緣結構</span>
+            <span>${item.macroTag}</span>
+          </div>
+          <h4 class="compare-headline">${item.macroTitle}</h4>
+          <p class="compare-text">${item.macroText}</p>
+        </article>
+        <article class="compare-box is-gold">
+          <div class="compare-country">
+            <span>MICRO EXPERIENCE // 個體體感記憶</span>
+            <span>${item.microTag}</span>
+          </div>
+          <h4 class="compare-headline">${item.microTitle}</h4>
+          <p class="compare-text">${item.microText}</p>
+        </article>
+      `;
+    }
+
+    const economyModes = {
+      semi: `<strong>現實路徑（半導體島）：</strong>台灣的核心獲利來源是毛利率高達五成以上的半導體產業，而 AI 與高階晶片的終端引擎在美國。如果台灣拒絕與美國綁定，全球僅存的第二大替代買家只有中國，因此經濟結構上幾乎沒有「不選邊」的中間選項——「疑美」最終往往只能走向「親中」。`,
+      agri: `<strong>思想實驗（假如台灣是農業大國）：</strong>假設台灣賴以維生的是稻米與農產品出口，面對中國 14 億人口與美國 4 億人口的市場規模差異，台灣就真的無法輕易脫離中國市場（甚至得把阿里山、太魯閣全廢掉改種檳榔）。然而現實中台灣糧食自給率連自身溫飽都有限，我們的命脈是晶片而非農作。`
+    };
+
+    function selectEconomy(mode, btnEl) {
+      const out = document.getElementById('economy-output');
+      if (!out || !economyModes[mode]) return;
+
+      const buttons = document.querySelectorAll('.sim-strip .tab-btn');
+      buttons.forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+      if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+      out.innerHTML = economyModes[mode];
+    }
+
+    // 3. Myth Buster Data
+    const myths = [
+      {
+        claimTag: `表層話術 // 「大象與螞蟻」假設`,
+        claimText: `「中國有兩百萬軍隊，台灣是小螞蟻；大象踩死一隻螞蟻跟踩死兩隻沒差別，所以國防預算 0 元跟 1,000 億都一樣，不如靠溝通避戰。」`,
+        realityTag: `客觀證據 // 跨海作戰與空防對等`,
+        realityText: `這個前提在軍事科學上並不成立。每年共機擾台約五千多架次，台灣僅靠一百多架 F-16 便能每一次以「兩架伴飛一架」成功攔截喊話，從未出現「追不到、只能在總統府上空隨意盤旋」的技術代差。加上中共跨海登陸台灣本島的難度極高，只要維持足夠防禦嚇阻，台灣絕非任人踩死的螞蟻。`
+      },
+      {
+        claimTag: `表層話術 // 「純粹疑美獨立」論`,
+        claimText: `「美國與中國都不可信，台灣只要擺脫美國干預、不當美國棋子，就能自主發展經貿與外交。」`,
+        realityTag: `結構現實 // 唯一替代買家效應`,
+        realityText: `「既疑美又疑中」的人確實存在，但在現實產業邏輯中極難成立。美中自 2018 年起處於全面結構性競爭，台灣的高毛利晶片供應鏈與美國深度綁定；若強行切斷與美國的經貿與安全連結，在缺乏其他同等量體的買家下，實質上只會把台灣推向中國市場的單邊依賴。`
+      },
+      {
+        claimTag: `表層話術 // 選戰突襲陰謀論`,
+        claimText: `「某候選人背後拿了索羅斯或境外勢力的錢，正在執行外國意志，把台灣推向戰場。」`,
+        realityTag: `脈絡拆解 // 精準鎖定的認知作戰`,
+        realityText: `這套論述六年前已在美國 X 平台上流行過一輪，卻在選舉後段如晴天霹靂般大量湧現。真正能廣泛動員的議題是「光電水」或「核能」（能同時燒向台北與台南）；反觀「索羅斯」對整個民進黨毫無意義，卻能精準打擊具有特定背景的沈伯洋，顯示發動者評估其極可能當選而量身訂做假訊息。`
+      },
+      {
+        claimTag: `表層話術 // 「超越統獨務實論」`,
+        claimText: `「國民黨沒辦法統一、民進黨沒辦法法理獨立，所以『統獨根本是假議題』，大家只要關心民生就好。」`,
+        realityTag: `深層結構 // 籠罩一切的大雨傘`,
+        realityText: `字面邏輯看似成立，實際上卻倒果為因。台灣政治的所有分裂，幾乎都圍繞著「如何維持現狀」與「是否屬於同一個國家」的分歧。只要最上層這把國族定位的大雨傘沒有收起來，健保、能源、外交與國防討論都無法正常化，隨時會被拉回「投錯就毀滅」的對立軸線。`
+      }
+    ];
+
+    function selectMyth(idx, btnEl) {
+      const item = myths[idx];
+      if (!item) return;
+
+      const output = document.getElementById('myth-output');
+      if (!output) return;
+
+      const buttons = document.querySelectorAll('.myth-btn');
+      buttons.forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+      if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+      output.innerHTML = `
+        <article class="claim-card">
+          <span class="card-tag">${item.claimTag}</span>
+          <p class="compare-text">${item.claimText}</p>
+        </article>
+        <article class="reality-card">
+          <span class="card-tag">${item.realityTag}</span>
+          <p class="compare-text">${item.realityText}</p>
+        </article>
+      `;
+    }
+
+    // 4. Discourse Decoder Data
+    const phrases = [
+      {
+        surfaceTitle: `表面宣稱：超然中立、遠離紛爭`,
+        surfaceText: `說話者試圖站在道德制高點，暗示「政治是骯髒、虛假且充滿算計的」，而自己只是追求純粹事實或理性生活，不想被藍綠惡鬥污染。`,
+        actualTitle: `實際訊號：無法反駁的「體面認輸」`,
+        actualText: `葉耀元指出，心中沒有政治參照的人根本講不出這五個字。當對方說出「政治歸政治」，真正傳遞的訊號是：「你講的道理我其實反駁不了，但我討厭你的結論與立場，所以我決定用這句話強制畫下句點、優雅地離開這場討論。」`
+      },
+      {
+        surfaceTitle: `表面宣稱：藝術創作不該涉入意識形態`,
+        surfaceText: `主張創作者、歌手或運動員只要專注於作品與舞台表現，不應該表態，也不該用國家認同或政治視角去檢視娛樂文化。`,
+        actualTitle: `實際訊號：迴避文化產業背後的市場與審查現實`,
+        actualText: `無論是 2000 年代的《讓子彈飛》或今日的《葬送的芙莉蓮》，文化產出能否存在，本身就取決於當地是否擁有言論與創作自由的政治制度。高喊「音樂歸音樂」，往往是拒絕面對作品背後已經發生或正在發生的政治審查條件。`
+      },
+      {
+        surfaceTitle: `表面宣稱：只談建設與民生，不談意識形態`,
+        surfaceText: `地方候選人強調專注路平燈亮、福利政策或產業招商，刻意將國家主權與兩岸定位議題排除在公共辯論之外。`,
+        actualTitle: `實際訊號：因失去中間論述空間而採取的戰術迴避`,
+        actualText: `當民進黨吸納了「中華民國台灣」的中間認同板塊，而北京又將中華民國本身視為台獨選項時，部分在野政治人物為了避免同時得罪中間選民與北京，只好選擇徹底不談國家未來想像，藉此延後面對核心的路線抉擇。`
+      }
+    ];
+
+    function selectPhrase(idx, btnEl) {
+      const item = phrases[idx];
+      if (!item) return;
+
+      const output = document.getElementById('phrase-output');
+      if (!output) return;
+
+      const buttons = document.querySelectorAll('.decoder-box .tab-btn');
+      buttons.forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
+      if (btnEl) { btnEl.classList.add('is-active'); btnEl.setAttribute('aria-pressed', 'true'); }
+
+      output.innerHTML = `
+        <div>
+          <span class="card-tag" style="color: var(--on-surface-variant);">SURFACE CLAIM // 話術表面包裝</span>
+          <h4 class="compare-headline" style="margin-bottom: var(--space-xs);">${item.surfaceTitle}</h4>
+          <p class="compare-text">${item.surfaceText}</p>
+        </div>
+        <div>
+          <span class="card-tag" style="color: var(--secondary);">ACTUAL SIGNAL // 政治學潛台詞解碼</span>
+          <h4 class="compare-headline" style="margin-bottom: var(--space-xs);">${item.actualTitle}</h4>
+          <p class="compare-text">${item.actualText}</p>
+        </div>
+      `;
+    }
+
+    // Initialize interactive sections & scroll reveal
+    document.addEventListener('DOMContentLoaded', function () {
+      selectCompareTab('cycle', document.querySelector('#sec-democracy .tab-btn'));
+      selectEra(0, document.querySelector('.era-btn'));
+      selectEconomy('semi', document.querySelector('.sim-strip .tab-btn'));
+      selectMyth(0, document.querySelector('.myth-btn'));
+      selectPhrase(0, document.querySelector('.decoder-box .tab-btn'));
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    });
+  </script>
+</body>
+</html>
